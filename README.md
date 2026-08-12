@@ -5,7 +5,7 @@ using a graph neural network transfer-learned from a pretrained molecular
 representation model and fine-tuned on NIST vapor-pressure data.
 
 A live single-molecule/trend demo of this same model is also available as a small
-web app ([gem_vp](https://github.com/aaron-1999/gem_vp_prediction_private)); this
+web app ([gem_vp](https://discovered-fruits-strip-trusts.trycloudflare.com)); this
 repository is the batch/offline version — point it at your own CSV of molecules and
 temperatures and it predicts all of them.
 
