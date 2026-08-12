@@ -1,0 +1,5 @@
+paddlepaddle==2.6.2
+pgl==2.2.6
+rdkit>=2022.9.1
+numpy>=1.21,<2.0
+pandas>=1.3
